@@ -1,0 +1,9 @@
+https://dev.to/msnmongare/integrating-lipa-na-mpesa-kcb-mpesa-stk-push-with-nodejs-34kp
+
+https://sandbox.buni.kcbgroup.com/devportal/apis/6396efd5-de10-4b04-adec-128f54349614/comments
+
+one terminal:
+tunnelmole 3000
+
+another terminal:
+node index.js
